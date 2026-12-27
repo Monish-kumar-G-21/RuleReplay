@@ -36,10 +36,11 @@ Unsupported conditions must be checked manually. A simple pattern recogniser can
 
 ## Reproducible evaluation
 
-- 49 Node tests cover boundaries, ambiguous notices, amendments, exact evidence links, historical restrictions and cohort checks.
+- 50 Node tests cover boundaries, ambiguous notices, amendments, exact evidence links, historical restrictions and cohort checks.
 - 12 Python tests cover persistence, concurrent appends, PDF import, access checks, invalid files and model references.
 - The Chrome test runs against a temporary archive and the standalone browser demo. It exercises both mobile and desktop widths, report downloads, input escaping, cohort import, simulation, changes, search and folder ingestion.
-- In a synthetic sweep, 101 CGPA points × 5 branches × 5 graduation years × 4 backlog counts give 10,100 profiles. Lowering a strict above-8.0 requirement to 7.5 with two eligible branches gives 51 newly eligible scores × 2 branches × 1 batch × 1 active-backlog value = **102** new matches. The benchmark checks every outcome against an independent formula. The remaining 9,998 academic decisions are unchanged. This is a controlled logic check, not a real student cohort or a general accuracy estimate.
+- In the **browser demo**, V2 to V3 changes an inclusive minimum of 8.0 to 7.5 across all five branches. There are 50 newly qualifying CGPA points × 5 branches × 1 eligible batch × 1 allowed backlog count = **250** new matches. Another 130 still match and 9,720 still fall below criteria.
+- In a **separate synthetic benchmark**, 101 CGPA points × 5 branches × 5 graduation years × 4 backlog counts give 10,100 profiles. Lowering a strict above-8.0 requirement to 7.5 with two eligible branches gives 51 newly eligible scores × 2 branches × 1 batch × 1 active-backlog value = **102** new matches. The benchmark checks every outcome against an independent formula. The remaining 9,998 academic decisions are unchanged. This is a controlled logic check, not a real student cohort or a general accuracy estimate.
 - An [adapted historical example](examples/real-case.md) exercises a cutoff correction while keeping the original branch and degree rules. The source archive does not provide ground truth on individual applications.
 
 ## Deployment boundaries

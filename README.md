@@ -15,7 +15,7 @@ Open **docs/index.html** directly in a browser. It works offline without install
 1. Open **Graduate engineer**. Compare V2 and V3. The minimum CGPA changes from 8.0 to 7.5.
 2. Select **V3 · L1** to read the amendment, then **Checks** to find the degree requirement inherited from V1.
 3. Set CGPA to 7.40 under **What if**. The simulation never changes the saved profile.
-4. Choose **Compare profiles**. In this example, 102 of 10,100 synthetic profiles gain a match. The tool also accepts an anonymous JSON array and computes results in the tab.
+4. Choose **Compare profiles**. In this example, 250 of 10,100 synthetic profiles gain a match. The separate benchmark in DESIGN.md limits the branches and uses a strict initial cutoff, so 102 gain a match there. The tool also accepts an anonymous JSON array and computes results in the tab.
 5. Open **AI research fellowship**. An unspecified backlog rule goes to review. Try **Ask** to retrieve the source lines.
 
 ## Private workspace

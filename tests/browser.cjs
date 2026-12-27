@@ -31,6 +31,7 @@ const os=require("node:os");
  console.log(url,await text(".hero"));
  assert.match(await text(".hero"),/now meet/);
  await btn("cohort");assert.match(await text("#analysis"),/10,100/);
+ assert.equal(await text("#analysis .group > div:nth-child(2) b"),"250");
  await p.locator("#cohort").setInputFiles({name:"profiles.json",mimeType:"application/json",buffer:Buffer.from('[{"cgpa":7.8,"degree":"Integrated M.Tech","batch":2028,"active":0}]')});
  await p.getByText("1 imported profile").waitFor();await click("#dialog .x");
  await btn("cite");assert.match(await text(".focus"),/7.5/);

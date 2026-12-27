@@ -88,3 +88,16 @@ test("cohort applies both versions and partitions all outcomes",()=>{
  assert.throws(()=>RR.compareGroup(a,b,[{email:"private"}]));
  assert.throws(()=>RR.compareGroup(a,b,[{cgpa:17}]));
 });
+
+test('interactive demo and stricter branch benchmark have distinct cutoffs and scopes',()=>{
+ const [,a,b]=replay(sampleData().tracks[0].versions);
+ const [old,updated]=replay([{text:'Minimum CGPA: Above 8.0\nBranch: ECE, EE\nNo active backlogs\nBatch: 2026'},
+   {text:'Revised CGPA cutoff: 7.5',patch:true}]);
+ const profiles=[];
+ for(let i=725;i<=825;i++)for(const branch of ['ECE','EE','CS','ME','IT'])
+   for(let batch=2024;batch<=2028;batch++)for(let active=0;active<4;active++)
+     profiles.push({cgpa:i/100,degree:'Integrated M.Tech',branch,batch,active});
+ assert.equal(profiles.length,10100);
+ assert.deepEqual(RR.compareGroup(a,b,profiles),{gain:250,loss:0,stable:130,out:9720,review:0});
+ assert.deepEqual(RR.compareGroup(old,updated,profiles),{gain:102,loss:0,stable:50,out:9948,review:0});
+});
