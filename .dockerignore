@@ -1,0 +1,11 @@
+*
+!app.py
+!rr/
+!rr/*.py
+!docs/
+!docs/*.js
+!docs/*.css
+!docs/*.html
+!docs/*.svg
+!requirements.txt
+**/__pycache__

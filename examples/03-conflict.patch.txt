@@ -1,0 +1,3 @@
+CGPA: 8.2
+Minimum CGPA: 7.8
+No backlogs

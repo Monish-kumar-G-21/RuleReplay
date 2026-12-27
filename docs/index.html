@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en" data-build="public">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RuleReplay · Notice desk</title>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script><script defer src="demo.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<header><nav><a class="logo" href="./"><img src="mark.svg" width="36" height="36" alt="">RuleReplay</a>
+<div class="navlinks"><button data-do="home" class="current">Notice desk</button><button data-do="alerts">Activity <i id="dot"></i></button><button data-do="guide">Guide</button></div>
+<div class="end"><button class="tag" data-do="mode" id="mode"></button><button class="profile" data-do="profile" id="profile" aria-label="Edit profile"></button></div>
+</nav></header>
+<main>
+<section class="intro"><div><h1>Notice desk</h1><p>Trace a rule change from the original notice to your profile.</p></div>
+<div class="actions"><button class="btn" data-do="watch" id="watch">Inbox</button><button class="btn primary" data-do="new">+ New notice</button></div></section>
+<div id="banner"></div>
+<div class="layout"><aside><div class="search"><span id="glass"></span><input type="search" id="search" placeholder="Search notices" aria-label="Search notices"></div>
+<div id="filters" class="filters"></div><div id="list"></div><div id="legend"></div></aside>
+<article id="detail"></article></div>
+<footer>RuleReplay &nbsp;·&nbsp; 1.0 <span>Checks cover supported conditions only. Confirm with the issuer before applying.</span></footer>
+</main>
+<dialog id="dialog" aria-labelledby="dialog-title"></dialog>
+<div id="toast" role="status"></div>
+<noscript>Please enable JavaScript to use RuleReplay.</noscript>
+</body></html>
